@@ -4686,7 +4686,7 @@ when resuming.**
 > stays at the Sealed Reference and `main` carries the commit for whenever that line is next built. The POC33 preview theme is renamed `Crema Italia POC33 Sealed
 > Reference` so the deploy skill's prune can never select it. Reasoning: §9 2026-11-17 (bulk model).
 
-**▶ BULK LINE — branch `poc-bulk` (opened 2026-11-23) — POC_Bulk_v5 deployed + pull-and-diff proved 2026-12-10. The line is ONE OVER the cap of three until v2 is pruned on Steve's go.**
+**▶ BULK LINE — branch `poc-bulk` (opened 2026-11-23) — POC_Bulk_v5 deployed + pull-and-diff proved 2026-12-10; v2 pruned the same day on Steve's go.**
 
 | What | Theme | Id |
 |---|---|---|
@@ -4695,7 +4695,6 @@ when resuming.**
 | **Newest bulk preview** | "Crema Italia POC_Bulk_v5 Preview" | `186304430249` |
 | Prior bulk preview | "Crema Italia POC_Bulk_v4 Preview" | `185998803113` |
 | Prior bulk preview | "Crema Italia POC_Bulk_v3 Preview" | `185996378281` |
-| Prior bulk preview (over the cap; prune pending Steve's explicit go) | "Crema Italia POC_Bulk_v2 Preview" | `185996279977` |
 
 > Themes on this line are named `Crema Italia POC_Bulk_v<N> Preview`, change lists are
 > `docs/POC_Bulk_v<N>_change_list.md`, the cap is three per line, and the upstream for the unpushed
@@ -4756,8 +4755,8 @@ when resuming.**
 > (`6710952`), deployed once here. Proved by pull-and-diff: both sides 40 files, zero mismatches
 > after normalising line endings, exactly one theme of that name, batch content asserted on the pulled
 > files. `theme check` 9 / 0 / 0 new. No prune: two previews on this line against a cap of three.
-> Preview: `https://crema-italia.myshopify.com?preview_theme_id=185996279977` - open it in a real
-> browser. Ledger: `docs/POC_Bulk_v2_change_list.md`.
+> **Pruned 2026-12-10** on Steve's explicit go (name, id and role asserted against live JSON in the
+> same run as the delete); its batch is `1433509` on `main` and is redeployable. Ledger: `docs/POC_Bulk_v2_change_list.md`.
 >
 > **What POC_Bulk_v1 was (2026-11-24):** the SCA-aligned taste quiz - a model-neutral change built on
 > `main` (commit `de70f61`) and merged forward (`10709d2`), deployed once here because the files are

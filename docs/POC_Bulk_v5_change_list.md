@@ -51,5 +51,6 @@ Our model resolved by keeping the new paragraphs plus the bulk-only Florida sent
 
 ## Open
 
-- The bulk line is one over its cap of three. POC_Bulk_v2 (`185996279977`) is pruned only on
-  Steve's explicit go by name and id; its batch is in git and redeployable.
+- None. POC_Bulk_v2 (`185996279977`) was pruned 2026-12-10 on Steve's explicit go, after v5 was
+  proven; name, id and role asserted against live JSON in the same run as the delete. Its batch
+  is `1433509` on `main` and is redeployable. The line holds v3, v4, v5.
