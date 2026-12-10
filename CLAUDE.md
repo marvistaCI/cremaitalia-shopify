@@ -4686,15 +4686,16 @@ when resuming.**
 > stays at the Sealed Reference and `main` carries the commit for whenever that line is next built. The POC33 preview theme is renamed `Crema Italia POC33 Sealed
 > Reference` so the deploy skill's prune can never select it. Reasoning: §9 2026-11-17 (bulk model).
 
-**▶ BULK LINE — branch `poc-bulk` (opened 2026-11-23) — POC_Bulk_v4 deployed + pull-and-diff proved 2026-11-24; refreshed in place with the founder story, the About rewrites and the policy-page link fix 2026-11-25 (re-proved).**
+**▶ BULK LINE — branch `poc-bulk` (opened 2026-11-23) — POC_Bulk_v5 deployed + pull-and-diff proved 2026-12-10. The line is ONE OVER the cap of three until v2 is pruned on Steve's go.**
 
 | What | Theme | Id |
 |---|---|---|
 | **Live (published)** | `crema-italia-coming-soon-theme` | `150557294761` |
 | **Frozen point of return (sealed line)** | "Crema Italia POC33 Sealed Reference" | `185329090729` |
-| **Newest bulk preview** | "Crema Italia POC_Bulk_v4 Preview" | `185998803113` |
+| **Newest bulk preview** | "Crema Italia POC_Bulk_v5 Preview" | `186304430249` |
+| Prior bulk preview | "Crema Italia POC_Bulk_v4 Preview" | `185998803113` |
 | Prior bulk preview | "Crema Italia POC_Bulk_v3 Preview" | `185996378281` |
-| Prior bulk preview | "Crema Italia POC_Bulk_v2 Preview" | `185996279977` |
+| Prior bulk preview (over the cap; prune pending Steve's explicit go) | "Crema Italia POC_Bulk_v2 Preview" | `185996279977` |
 
 > Themes on this line are named `Crema Italia POC_Bulk_v<N> Preview`, change lists are
 > `docs/POC_Bulk_v<N>_change_list.md`, the cap is three per line, and the upstream for the unpushed
@@ -4706,7 +4707,16 @@ when resuming.**
 > **The full planned-changes list for this line is `docs/POC_Bulk_plan.md`** (consolidated 2026-11-24);
 > strike items there as they ship, and keep state here.
 >
-> **What POC_Bulk_v4 is (2026-11-24):** the product-only gallery (our bag / label close-up / loose
+> **What POC_Bulk_v5 is (2026-12-10):** the home page's founder story and Our model selection copy in
+> Steve's words. Story: "you get it", the cupboard line out, closing on the reader ("to give you the
+> same opportunity to discover and taste these roasts"). Our model: curation vs. aggregation, who the
+> roasters are, how they are found, "They roast, we curate.", the Florida repack sentence (bulk only)
+> and "Discover our roasters." Model-neutral parts on `main` (`08da55d`), merged forward (`13e806f`).
+> Proved by pull-and-diff: 40 files both sides, zero mismatches after normalising line endings, exactly
+> one theme of that name, new copy asserted on the pulled file. `theme check` 9 / 0 / 0 new. Preview:
+> `https://crema-italia.myshopify.com?preview_theme_id=186304430249`. Ledger: `docs/POC_Bulk_v5_change_list.md`.
+>
+> **What POC_Bulk_v4 was (2026-11-24):** the product-only gallery (our bag / label close-up / loose
 > beans), the repack story told once as a three-slot placeholder strip on the Promise page, and the
 > hero shortened to **"Roasted in Italy."** (Steve). Branch only. **Refreshed in place 2026-11-25** with
 > the founder story rewrite (model-neutral, `main` `25eb305`, merged forward), re-proved by pull-and-diff;
